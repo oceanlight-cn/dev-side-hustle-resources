@@ -1,0 +1,11 @@
+GitHub Repository Name Suggestion:
+dev-side-hustle-resources
+
+Repository Description:
+Resources, checklists, and templates for developers building side hustles, source code products, small tools, and SEO-driven digital products.
+
+Website:
+https://devsidehustle.com/
+
+Suggested Topics:
+developer-side-hustle, source-code-products, indie-hacker, digital-products, seo, developer-tools, wordpress, python, docker
